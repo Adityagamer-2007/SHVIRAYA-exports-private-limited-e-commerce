@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" fill="none">
+  <rect width="720" height="500" fill="#F2EEE5"/>
+  <path d="M0 388c124-23 224-6 344 3 124 9 245-11 376-22v131H0V388Z" fill="#E4D9C7"/>
+  <path d="M151 146c20-17 41-23 58-23h302c17 0 38 6 58 23l-19 247c-2 21-19 36-40 36H210c-21 0-38-15-40-36l-19-247Z" fill="#C9A96E"/>
+  <path d="M159 149c19-20 40-30 60-30h282c20 0 41 10 60 30l-14 24H173l-14-24Z" fill="#B9955C"/>
+  <path d="M185 176h350v213c0 12-10 22-22 22H207c-12 0-22-10-22-22V176Z" fill="#E4D4B2"/>
+  <path d="M202 191h316v9H202zm0 179h316v8H202z" fill="#B58C52"/>
+  <path d="M215 236c17 24 31 52 38 84m-5-77c17 22 31 45 38 73m-5-90c17 24 31 53 38 88" stroke="#788047" stroke-width="3" stroke-linecap="round"/>
+  <path d="M249 250c-16-18-26-26-34-25 2 14 12 23 34 25Zm15 31c-17-18-28-25-36-23 4 13 14 21 36 23Zm16 30c-17-17-28-23-36-21 4 13 14 19 36 21Zm-42-90c-2-23 0-35 7-40 9 13 7 27-7 40Zm33 53c-2-23 0-35 7-40 9 13 7 27-7 40Zm32 41c-2-23 0-35 7-40 9 13 7 27-7 40Z" fill="#9AA06A"/>
+  <rect x="337" y="230" width="172" height="117" rx="2" fill="#FAF8F4"/>
+  <text x="423" y="265" fill="#4A2410" font-family="Georgia,serif" font-size="21" text-anchor="middle">INDIAN GRAIN</text>
+  <path d="M362 281h122" stroke="#C99A2E" stroke-width="2"/>
+  <text x="423" y="312" fill="#4A2410" font-family="Georgia,serif" font-size="27" text-anchor="middle">BASMATI</text>
+  <text x="423" y="333" fill="#745F50" font-family="Arial,sans-serif" font-size="11" letter-spacing="2" text-anchor="middle">RICE · INDIA</text>
+  <path d="M554 170c21-21 39-39 50-70m-23 80c18-23 31-46 37-72m-69 76c10-25 17-52 16-81" stroke="#788047" stroke-width="2" stroke-linecap="round"/>
+  <path d="M604 105c-20-4-28-14-25-28 16 1 25 9 25 28Zm11-6c2-20 11-29 25-27 0 14-8 23-25 27Zm-32 31c-20-4-28-14-25-28 15 2 24 10 25 28Zm23-1c2-20 11-29 25-27 0 14-8 23-25 27Z" fill="#8C9560"/>
+  <path d="M129 397h462" stroke="#B58C52" stroke-width="2" opacity=".65"/>
+</svg>

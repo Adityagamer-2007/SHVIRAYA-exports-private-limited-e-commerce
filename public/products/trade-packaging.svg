@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" fill="none">
+  <rect width="720" height="500" fill="#F1EEE7"/>
+  <path d="M0 400c177-19 369 12 720-25v125H0V400Z" fill="#E2D9CA"/>
+  <path d="m157 200 203-88 203 88-203 92-203-92Z" fill="#C39A61"/>
+  <path d="M157 200v191l203 84V292l-203-92Z" fill="#B48952"/>
+  <path d="M563 200v191l-203 84V292l203-92Z" fill="#9D7648"/>
+  <path d="m246 161 204 91v183l-204-84V161Z" fill="#D3B17C"/>
+  <path d="M360 112v180m-203-92 203 92 203-92" stroke="#765638" stroke-width="3"/>
+  <path d="M330 113h60v178h-60z" fill="#FAF8F4"/>
+  <path d="M341 139h38v9h-38zm0 22h38v7h-38zm0 20h26v7h-26z" fill="#B58C52"/>
+  <path d="M160 419h400" stroke="#A98755" stroke-width="2" opacity=".55"/>
+  <text x="360" y="457" fill="#4A2410" font-family="Georgia,serif" font-size="22" text-anchor="middle">Trade packaging · illustration</text>
+</svg>

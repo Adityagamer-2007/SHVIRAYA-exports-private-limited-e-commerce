@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 560" fill="none">
+  <rect width="620" height="560" fill="#F0EEE8"/>
+  <path d="M0 441c156-21 324-11 620-35v154H0V441Z" fill="#E0D9CB"/>
+  <path d="M189 411h241v28H189z" fill="#7C664D"/>
+  <path d="m300 410 24-171 31-1 43 171h-29l-30-123-18 124h-21Z" fill="#8A765F"/>
+  <path d="m320 247 34-8 76-100 23 16-83 111-53-19Z" fill="#A28B6D"/>
+  <path d="M420 105c16-16 47-15 64 2l26 28-48 42-46-36c-14-10-11-24 4-36Z" fill="#C99A2E"/>
+  <path d="M435 115c12-12 30-13 41-2l15 15-30 27-24-20c-8-6-9-13-2-20Z" fill="#F7E5B2"/>
+  <path d="M190 410h239m-111-4 40-147" stroke="#5E4B38" stroke-width="3"/>
+  <circle cx="311" cy="425" r="5" fill="#C99A2E"/>
+  <path d="M111 470h397" stroke="#A98755" stroke-width="2" opacity=".55"/>
+  <text x="310" y="513" fill="#4A2410" font-family="Georgia,serif" font-size="22" text-anchor="middle">Compact desk electronics</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 560" fill="none">
+  <rect width="620" height="560" fill="#F2F0E9"/>
+  <path d="M0 451c164-26 327-4 620-35v144H0V451Z" fill="#E1DDCE"/>
+  <path d="M266 112h88v46h-88z" fill="#6F7855"/>
+  <path d="M252 151h116v46H252z" fill="#7E8960"/>
+  <path d="M211 195c0-18 14-32 32-32h134c18 0 32 14 32 32v237c0 28-21 49-49 49h-100c-28 0-49-21-49-49V195Z" fill="#C5C6A8"/>
+  <path d="M230 218c0-11 9-20 20-20h120c11 0 20 9 20 20v199c0 18-14 32-32 32h-96c-18 0-32-14-32-32V218Z" fill="#E8E8D6"/>
+  <path d="M252 278h116v91H252z" fill="#FAF8F4"/>
+  <path d="M276 301c8-11 17-17 26-17s18 6 26 17m-52 15h52" stroke="#788047" stroke-width="2"/>
+  <text x="310" y="346" fill="#4A2410" font-family="Georgia,serif" font-size="16" text-anchor="middle">HOMECARE</text>
+  <path d="M197 471h226" stroke="#9A5A1E" stroke-width="2" opacity=".5"/>
+  <text x="310" y="512" fill="#745F50" font-family="Arial,sans-serif" font-size="12" letter-spacing="2" text-anchor="middle">ILLUSTRATIVE PLACEHOLDER</text>
+</svg>

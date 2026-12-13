@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" fill="none">
+  <rect width="720" height="500" fill="#F0EEE8"/>
+  <path d="M0 404c158-27 352 12 720-23v119H0V404Z" fill="#DFD9CB"/>
+  <path d="m177 164 247-44 64 232-247 44-64-232Z" fill="#B9844D"/>
+  <path d="m194 176 215-38 51 199-215 38-51-199Z" fill="#F7F1E6"/>
+  <path d="m227 200 151-27m-142 58 151-27m-141 58 151-27m-141 58 151-27m-140 58 150-27" stroke="#C9B89D" stroke-width="3"/>
+  <path d="m229 143 249 58-56 239-249-58 56-239Z" fill="#55705F"/>
+  <path d="m245 158 215 50-47 199-215-50 47-199Z" fill="#E8E7D8"/>
+  <path d="m284 220 141 33m-148-3 141 33m-148-3 141 33m-148-3 141 33" stroke="#B7B69E" stroke-width="3"/>
+  <path d="m493 153 38 11-62 210-38-11 62-210Z" fill="#C99A2E"/>
+  <path d="m493 153 38 11-8 27-38-11 8-27Z" fill="#9A5A1E"/>
+  <path d="m469 374-13 28 29-19-16-9Z" fill="#70513A"/>
+  <path d="M161 438h402" stroke="#A98755" stroke-width="2" opacity=".55"/>
+  <text x="358" y="472" fill="#4A2410" font-family="Georgia,serif" font-size="22" text-anchor="middle">Everyday stationery</text>
+</svg>

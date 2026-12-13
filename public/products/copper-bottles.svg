@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 560" fill="none">
+  <rect width="620" height="560" fill="#EEE8DD"/>
+  <path d="M0 447c140-28 295-15 620-39v152H0V447Z" fill="#E0D4C1"/>
+  <path d="M181 150h93v34c0 14-9 24-18 34l-8 10v192c0 22-15 39-37 39h-28c-22 0-37-17-37-39V228l-8-10c-9-10-18-20-18-34v-34h93Z" fill="#A85F32"/>
+  <path d="M155 235h102v193c0 14-10 24-24 24h-54c-14 0-24-10-24-24V235Z" fill="#B87447"/>
+  <path d="M173 150h49v48h-49zm0-31h49v30h-49z" fill="#82451F"/>
+  <path d="M171 243v175m58-174v174" stroke="#D59A67" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+  <path d="M174 287h63" stroke="#8D4F2C" stroke-width="2"/>
+  <path d="M195 314c-13 8-18 19-17 31 14 1 25-7 29-22 5 15 15 23 30 22 0-12-6-23-19-31-9-6-17-6-23 0Z" stroke="#F0D8B1" stroke-width="2"/>
+  <path d="M397 180h81v31c0 11-8 21-17 31l-7 8v177c0 20-15 35-35 35h-21c-20 0-35-15-35-35V250l-7-8c-9-10-17-20-17-31v-31h58Z" fill="#9A542C"/>
+  <path d="M363 255h89v172c0 13-9 22-22 22h-45c-13 0-22-9-22-22V255Z" fill="#B36D40"/>
+  <path d="M380 180h40v42h-40zm0-27h40v26h-40z" fill="#78421F"/>
+  <path d="M380 267v151m43-151v151" stroke="#D59A67" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+  <path d="M379 307h56" stroke="#8D4F2C" stroke-width="2"/>
+  <path d="M397 332c-11 7-15 16-14 27 12 1 20-6 24-19 4 13 13 20 25 19 0-11-5-20-16-27-8-5-14-5-19 0Z" stroke="#F0D8B1" stroke-width="2"/>
+  <path d="M144 462h342" stroke="#9A5A1E" stroke-width="1.5" opacity=".55"/>
+  <text x="309" y="508" fill="#4A2410" font-family="Georgia,serif" font-size="22" text-anchor="middle">Copper water bottles</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 560" fill="none">
+  <rect width="620" height="560" fill="#F2EEE5"/>
+  <path d="M0 448c153-19 335-10 620-39v151H0V448Z" fill="#E4D9C7"/>
+  <path d="M178 235c5-67 52-113 132-113s127 46 132 113" stroke="#84603D" stroke-width="15" stroke-linecap="round"/>
+  <path d="M139 226h342l-29 205c-3 21-20 36-41 36H209c-21 0-38-15-41-36l-29-205Z" fill="#B9844D"/>
+  <path d="M147 242h326M151 273h317M155 305h309M160 337h300M165 369h290M170 401h280" stroke="#E0B97E" stroke-width="11"/>
+  <path d="M184 232v212m42-212v229m42-229v229m42-229v229m42-229v229m42-229v229m42-229v212" stroke="#8D6139" stroke-width="7"/>
+  <path d="M139 226c38 17 74 25 171 25s133-8 171-25" stroke="#765338" stroke-width="9" stroke-linecap="round"/>
+  <path d="M139 226c19 15 33 33 39 55m303-55c-19 15-33 33-39 55" stroke="#D6A36B" stroke-width="5"/>
+  <path d="M188 468h244" stroke="#A17043" stroke-width="3"/>
+  <path d="M83 438h454" stroke="#B58C52" stroke-width="1.5" opacity=".55"/>
+  <text x="310" y="506" fill="#4A2410" font-family="Georgia,serif" font-size="22" text-anchor="middle">Woven in India</text>
+</svg>

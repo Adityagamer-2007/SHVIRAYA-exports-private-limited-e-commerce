@@ -1,0 +1,326 @@
+[
+  {
+    "slug": "premium-basmati-rice",
+    "name": "Premium basmati rice",
+    "direction": "export",
+    "origin": "India",
+    "originMark": "Grown in India",
+    "category": "rice-and-millets",
+    "summary": "Basmati rice for importers and wholesale buyers.",
+    "description": "Tell us your preferred grade, destination and pack size. Availability, final specification and export documents are confirmed for each enquiry.",
+    "moq": "On enquiry",
+    "packaging": "Bulk bag options (to confirm)",
+    "specs": [
+      { "label": "Grade", "value": "Confirm on enquiry" },
+      { "label": "Pack size", "value": "Confirm by destination" },
+      { "label": "Order volume", "value": "Discuss with our team" }
+    ],
+    "images": [
+      {
+        "src": "/products/basmati-rice.svg",
+        "alt": "Illustrative placeholder of a basmati rice sack"
+      },
+      {
+        "src": "/products/trade-packaging.svg",
+        "alt": "Illustrative placeholder of export packaging"
+      }
+    ]
+  },
+  {
+    "slug": "pearl-millet",
+    "name": "Pearl millet",
+    "direction": "export",
+    "origin": "India",
+    "originMark": "Grown in India",
+    "category": "rice-and-millets",
+    "summary": "Millet supply enquiries for bulk and trade requirements.",
+    "description": "Share the grade, intended use and destination market. The team can confirm available specifications and packing options against your order.",
+    "moq": "On enquiry",
+    "packaging": "Bulk bag options (to confirm)",
+    "specs": [
+      { "label": "Product type", "value": "Pearl millet" },
+      { "label": "Grade", "value": "Confirm on enquiry" },
+      { "label": "Pack size", "value": "Confirm by destination" }
+    ],
+    "images": [
+      {
+        "src": "/products/millet-grain.svg",
+        "alt": "Illustrative placeholder of pearl millet grain"
+      },
+      {
+        "src": "/products/trade-packaging.svg",
+        "alt": "Illustrative placeholder of export packaging"
+      }
+    ]
+  },
+  {
+    "slug": "whole-spices",
+    "name": "Whole spices",
+    "direction": "export",
+    "origin": "India",
+    "originMark": "Grown in India",
+    "category": "spices",
+    "summary": "Whole spice enquiries for wholesale and distribution.",
+    "description": "Specify the spice, preferred grade, packing format and destination. Product availability and applicable documents are confirmed before quotation.",
+    "moq": "On enquiry",
+    "packaging": "Bulk or retail format (to confirm)",
+    "specs": [
+      { "label": "Selection", "value": "Confirm product and grade" },
+      { "label": "Pack format", "value": "Confirm on enquiry" },
+      { "label": "Destination documents", "value": "Checked per market" }
+    ],
+    "images": [
+      {
+        "src": "/products/whole-spices.svg",
+        "alt": "Illustrative placeholder of whole spices"
+      },
+      {
+        "src": "/products/trade-packaging.svg",
+        "alt": "Illustrative placeholder of export packaging"
+      }
+    ]
+  },
+  {
+    "slug": "turmeric-powder",
+    "name": "Turmeric powder",
+    "direction": "export",
+    "origin": "India",
+    "originMark": "Grown in India",
+    "category": "spices",
+    "summary": "Turmeric powder enquiries for trade and food supply.",
+    "description": "Discuss the required specification, quantity and destination with our team. Grade, packing and any market-specific documents are confirmed for the order.",
+    "moq": "On enquiry",
+    "packaging": "Bulk or retail format (to confirm)",
+    "specs": [
+      { "label": "Grade", "value": "Confirm on enquiry" },
+      { "label": "Pack format", "value": "Confirm on enquiry" },
+      { "label": "Destination documents", "value": "Checked per market" }
+    ],
+    "images": [
+      {
+        "src": "/products/whole-spices.svg",
+        "alt": "Illustrative placeholder for turmeric and spices"
+      },
+      {
+        "src": "/products/trade-packaging.svg",
+        "alt": "Illustrative placeholder of export packaging"
+      }
+    ]
+  },
+  {
+    "slug": "fresh-okra",
+    "name": "Fresh okra",
+    "direction": "export",
+    "origin": "India",
+    "originMark": "Grown in India",
+    "category": "fresh-vegetables",
+    "summary": "Fresh vegetable enquiries for wholesale supply.",
+    "description": "Share the destination, expected volume and preferred dispatch window. Availability, produce specification and packing are checked for each request.",
+    "moq": "On enquiry",
+    "packaging": "Fresh produce packing (to confirm)",
+    "specs": [
+      { "label": "Availability", "value": "Confirm for requested dates" },
+      { "label": "Produce grade", "value": "Confirm on enquiry" },
+      { "label": "Transit requirements", "value": "Discuss by destination" }
+    ],
+    "images": [
+      {
+        "src": "/products/fresh-vegetables.svg",
+        "alt": "Illustrative placeholder of fresh vegetables"
+      },
+      {
+        "src": "/products/trade-packaging.svg",
+        "alt": "Illustrative placeholder of export packaging"
+      }
+    ]
+  },
+  {
+    "slug": "brass-diya-set",
+    "name": "Brass diya set",
+    "direction": "export",
+    "origin": "India",
+    "originMark": "Handmade in India",
+    "category": "pooja-articles",
+    "summary": "Traditional pooja articles for retail and wholesale enquiries.",
+    "description": "Tell us which articles and quantities you are sourcing. Finishes, set contents and protective packing are confirmed against the requested order.",
+    "moq": "On enquiry",
+    "packaging": "Protective packing (to confirm)",
+    "specs": [
+      { "label": "Material", "value": "Brass; confirm finish" },
+      { "label": "Set contents", "value": "Confirm on enquiry" },
+      { "label": "Protective packing", "value": "Discuss with our team" }
+    ],
+    "images": [
+      {
+        "src": "/products/brass-diya.svg",
+        "alt": "Illustrative placeholder of a brass diya"
+      },
+      {
+        "src": "/products/trade-packaging.svg",
+        "alt": "Illustrative placeholder of export packaging"
+      }
+    ]
+  },
+  {
+    "slug": "woven-storage-basket",
+    "name": "Woven storage basket",
+    "direction": "export",
+    "origin": "India",
+    "originMark": "Handmade in India",
+    "category": "handicrafts",
+    "summary": "Woven home goods for buyers seeking Indian handicrafts.",
+    "description": "Share the style, dimensions, order volume and destination. Available designs and export packing are confirmed with the supplier for each enquiry.",
+    "moq": "On enquiry",
+    "packaging": "Product-specific packing (to confirm)",
+    "specs": [
+      { "label": "Design", "value": "Confirm available styles" },
+      { "label": "Dimensions", "value": "Confirm on enquiry" },
+      { "label": "Packing", "value": "Discuss with our team" }
+    ],
+    "images": [
+      {
+        "src": "/products/woven-basket.svg",
+        "alt": "Illustrative placeholder of a woven storage basket"
+      },
+      {
+        "src": "/products/trade-packaging.svg",
+        "alt": "Illustrative placeholder of export packaging"
+      }
+    ]
+  },
+  {
+    "slug": "copper-water-bottle",
+    "name": "Copper water bottle",
+    "direction": "export",
+    "origin": "India",
+    "originMark": "From India",
+    "category": "copper-bottles",
+    "summary": "Copper bottles for homeware and retail supply.",
+    "description": "Confirm the bottle capacity, finish, quantity and destination with our team. Available variants and export packing are checked for each order.",
+    "moq": "On enquiry",
+    "packaging": "Retail or bulk carton (to confirm)",
+    "specs": [
+      { "label": "Capacity and finish", "value": "Confirm on enquiry" },
+      { "label": "Order quantity", "value": "Discuss with our team" },
+      { "label": "Carton details", "value": "Confirm before order" }
+    ],
+    "images": [
+      {
+        "src": "/products/copper-bottles.svg",
+        "alt": "Illustrative placeholder of copper water bottles"
+      },
+      {
+        "src": "/products/trade-packaging.svg",
+        "alt": "Illustrative placeholder of export packaging"
+      }
+    ]
+  },
+  {
+    "slug": "homecare-cleaning-concentrate",
+    "name": "Homecare cleaning concentrate",
+    "direction": "export",
+    "origin": "India",
+    "originMark": "From India",
+    "category": "homecare-products",
+    "summary": "Homecare product enquiries for business and retail supply.",
+    "description": "Share the intended use, required pack size and destination. Product composition, applicable documents and shipment requirements are confirmed before quotation.",
+    "moq": "On enquiry",
+    "packaging": "Pack format (to confirm)",
+    "specs": [
+      { "label": "Product details", "value": "Confirm on enquiry" },
+      { "label": "Pack size", "value": "Confirm on enquiry" },
+      { "label": "Destination requirements", "value": "Checked per market" }
+    ],
+    "images": [
+      {
+        "src": "/products/homecare-bottle.svg",
+        "alt": "Illustrative placeholder of a homecare bottle"
+      },
+      {
+        "src": "/products/trade-packaging.svg",
+        "alt": "Illustrative placeholder of export packaging"
+      }
+    ]
+  },
+  {
+    "slug": "everyday-stationery-set",
+    "name": "Everyday stationery set",
+    "direction": "import",
+    "origin": "China",
+    "originMark": "Sourced in China",
+    "category": "stationery",
+    "summary": "Stationery sourcing for offices, retailers and distributors.",
+    "description": "Tell us the stationery items, quantities and delivery destination. Product specifications, available colours and carton details are confirmed for each enquiry.",
+    "moq": "On enquiry",
+    "packaging": "Carton options (to confirm)",
+    "specs": [
+      { "label": "Item selection", "value": "Confirm on enquiry" },
+      { "label": "Colours and formats", "value": "Check current availability" },
+      { "label": "Carton details", "value": "Confirm before order" }
+    ],
+    "images": [
+      {
+        "src": "/products/stationery-notebooks.svg",
+        "alt": "Illustrative placeholder of notebooks and stationery"
+      },
+      {
+        "src": "/products/trade-packaging.svg",
+        "alt": "Illustrative placeholder of import packaging"
+      }
+    ]
+  },
+  {
+    "slug": "insulated-steel-tumbler",
+    "name": "Insulated steel tumbler",
+    "direction": "import",
+    "origin": "China",
+    "originMark": "Sourced in China",
+    "category": "tumblers",
+    "summary": "Tumbler sourcing for wholesale and retail requirements.",
+    "description": "Specify the capacity, finish and order quantity you need. Available variants, packing and destination requirements are checked before a quote is prepared.",
+    "moq": "On enquiry",
+    "packaging": "Individual or bulk pack (to confirm)",
+    "specs": [
+      { "label": "Capacity and finish", "value": "Confirm on enquiry" },
+      { "label": "Available variants", "value": "Check current availability" },
+      { "label": "Packing", "value": "Confirm before order" }
+    ],
+    "images": [
+      {
+        "src": "/products/steel-tumblers.svg",
+        "alt": "Illustrative placeholder of steel tumblers"
+      },
+      {
+        "src": "/products/trade-packaging.svg",
+        "alt": "Illustrative placeholder of import packaging"
+      }
+    ]
+  },
+  {
+    "slug": "compact-desk-electronics",
+    "name": "Compact desk electronics",
+    "direction": "import",
+    "origin": "China",
+    "originMark": "Sourced in China",
+    "category": "electronics",
+    "summary": "Small electronics sourcing for business and retail buyers.",
+    "description": "Share the product type, required specification and destination market. Compatibility, available models and any applicable documents are checked for each request.",
+    "moq": "On enquiry",
+    "packaging": "Retail carton options (to confirm)",
+    "specs": [
+      { "label": "Model and features", "value": "Confirm on enquiry" },
+      { "label": "Compatibility", "value": "Check for destination market" },
+      { "label": "Carton details", "value": "Confirm before order" }
+    ],
+    "images": [
+      {
+        "src": "/products/desk-electronics.svg",
+        "alt": "Illustrative placeholder of a compact desk lamp"
+      },
+      {
+        "src": "/products/trade-packaging.svg",
+        "alt": "Illustrative placeholder of import packaging"
+      }
+    ]
+  }
+]

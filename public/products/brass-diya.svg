@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 560" fill="none">
+  <rect width="620" height="560" fill="#F0ECE3"/>
+  <path d="M0 451c164-26 327-4 620-35v144H0V451Z" fill="#E4D9C7"/>
+  <path d="M175 363c-14-44 3-79 51-106 35-20 66-44 84-80 17 36 49 60 84 80 48 27 65 62 51 106-19 56-72 92-135 92s-116-36-135-92Z" fill="#B9872E"/>
+  <path d="M181 359c34 22 74 34 129 34s95-12 129-34c-5 52-55 89-129 89s-124-37-129-89Z" fill="#D2A447"/>
+  <path d="M180 359c40 15 82 22 130 22s90-7 130-22" stroke="#7D501A" stroke-width="4" stroke-linecap="round"/>
+  <path d="M215 353c18 6 39 9 60 9m69 0c21 0 42-3 60-9" stroke="#F0D28A" stroke-width="4" stroke-linecap="round"/>
+  <path d="M310 243c-23-34-25-61 0-96 25 35 23 62 0 96Z" fill="#C99A2E"/>
+  <path d="M310 229c-12-17-13-32 0-51 13 19 12 34 0 51Z" fill="#FFF2C6"/>
+  <path d="M254 310c-36-20-57-44-66-72 34 9 59 28 74 56m144 16c36-20 57-44 66-72-34 9-59 28-74 56" stroke="#927124" stroke-width="3" stroke-linecap="round"/>
+  <path d="M208 267c14 5 25 14 34 27m170-27c-14 5-25 14-34 27" stroke="#E8C66E" stroke-width="3" stroke-linecap="round"/>
+  <path d="M265 446v28m90-28v28m-111 0h132" stroke="#95631F" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="310" cy="344" r="10" fill="#F4DB9C"/>
+  <path d="M116 492h388" stroke="#B58C52" stroke-width="1.5" opacity=".65"/>
+  <text x="310" y="527" fill="#4A2410" font-family="Georgia,serif" font-size="22" text-anchor="middle">Brass diya · India</text>
+</svg>

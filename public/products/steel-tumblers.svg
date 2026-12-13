@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 560" fill="none">
+  <rect width="620" height="560" fill="#ECEFEB"/>
+  <path d="M0 446c164-24 327-5 620-34v148H0V446Z" fill="#D8DDD8"/>
+  <path d="M148 193h113l-10 230c-1 18-14 31-32 31h-29c-18 0-31-13-32-31l-10-230Z" fill="#AEB8B4"/>
+  <path d="M160 210h89l-9 209c-1 10-7 17-17 17h-36c-10 0-16-7-17-17l-10-209Z" fill="#E6EAE6"/>
+  <path d="M150 190h109v25H150z" fill="#778681"/>
+  <path d="M287 152h129l-11 272c-1 18-14 30-32 30h-42c-18 0-31-12-32-30l-12-272Z" fill="#899691"/>
+  <path d="M301 172h101l-10 247c0 10-7 17-17 17h-57c-10 0-17-7-17-17l-10-247Z" fill="#D8DEDA"/>
+  <path d="M289 149h125v28H289z" fill="#63716C"/>
+  <path d="M438 222h85l-8 200c-1 15-12 25-27 25h-24c-15 0-26-10-27-25l-8-200Z" fill="#B7C0BD"/>
+  <path d="M448 239h66l-7 180c0 8-6 14-14 14h-24c-8 0-14-6-14-14l-7-180Z" fill="#EDF0ED"/>
+  <path d="M440 219h81v22h-81z" fill="#818D89"/>
+  <path d="M172 253h62m77-44h90m44 57h51" stroke="#F6F7F5" stroke-width="5" stroke-linecap="round"/>
+  <path d="M111 472h397" stroke="#8B9992" stroke-width="2" opacity=".55"/>
+  <text x="310" y="515" fill="#4A2410" font-family="Georgia,serif" font-size="22" text-anchor="middle">Steel tumblers</text>
+</svg>

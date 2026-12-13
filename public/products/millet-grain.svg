@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" fill="none">
+  <rect width="720" height="500" fill="#F2EEE5"/>
+  <path d="M0 393c177-20 369 11 720-24v131H0V393Z" fill="#E4D9C7"/>
+  <path d="M218 150h284l-19 238c-2 20-18 35-38 35H275c-20 0-36-15-38-35l-19-238Z" fill="#BD9C68"/>
+  <path d="M218 151c23-19 47-28 68-28h148c21 0 45 9 68 28l-14 25H232l-14-25Z" fill="#A98755"/>
+  <path d="M251 179h218v207c0 11-9 20-20 20H271c-11 0-20-9-20-20V179Z" fill="#E7D7B5"/>
+  <path d="M282 225c15-30 30-58 43-94m6 97c6-35 15-67 28-94m5 92c-1-31 2-62 11-93" stroke="#788047" stroke-width="3" stroke-linecap="round"/>
+  <path d="M325 153c-18-13-24-26-18-38 15 3 22 15 18 38Zm35-5c-10-19-7-33 6-40 11 13 9 27-6 40Zm35 7c-5-21 1-33 15-36 8 15 3 28-15 36Zm-67 18c-18-12-24-24-18-36 15 2 22 13 18 36Zm48-9c-10-18-7-31 6-39 11 13 9 26-6 39Z" fill="#929964"/>
+  <rect x="286" y="270" width="149" height="76" fill="#FAF8F4"/>
+  <text x="360" y="297" fill="#4A2410" font-family="Georgia,serif" font-size="16" text-anchor="middle">INDIAN GRAIN</text>
+  <path d="M312 307h96" stroke="#C99A2E" stroke-width="1.5"/>
+  <text x="360" y="330" fill="#4A2410" font-family="Georgia,serif" font-size="21" text-anchor="middle">PEARL MILLET</text>
+  <text x="360" y="387" fill="#745F50" font-family="Arial,sans-serif" font-size="11" letter-spacing="2" text-anchor="middle">BULK SUPPLY · INDIA</text>
+  <path d="M160 421h400" stroke="#B58C52" stroke-width="2" opacity=".6"/>
+</svg>
